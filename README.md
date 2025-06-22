@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Moulya G</h1>
-<h3 align="center">A passionate Frontend Developer from India</h3>
+<h3 align="center">A passionate Software Developer from India</h3>
 
 <div align="center">
   <img src="https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif" alt="Coding" width="400"/>
@@ -7,7 +7,7 @@
 
 ---
 
-- 💬 Ask me about: **HTML, CSS, JavaScript, Angular, React, Java**
+- 💬 Ask me about: **HTML, CSS, JavaScript, Angular, React, Java,spring**
 - 📫 How to reach me: **moulyagreddy@gmail.com**
 - ⚡ Fun fact: **I think I am bad at joking 😄**
 
