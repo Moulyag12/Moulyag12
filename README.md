@@ -8,9 +8,9 @@ I enjoy designing REST APIs, developing scalable backend systems, solving engine
 
 Currently exploring **LLMs, Retrieval-Augmented Generation (RAG), and Agentic AI**.
 
-\<div align="center">
-&#x20; \<img src="[https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif](https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif)" alt="Coding" width="300"/>
-\</div>
+<div align="center">
+  <img src="https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif" alt="Coding" width="300"/>
+</div>
 
 ---
 
@@ -21,7 +21,7 @@ Currently exploring **LLMs, Retrieval-Augmented Generation (RAG), and Agentic AI
 - 🌱 Learning LLMs, RAG and AI Agent development
 - 🤝 Exploring open-source contributions, including CrewAI
 - 🎯 Interested in Backend Engineering and AI/ML
-- 📫 Reach me at: [**moulyagreddy@gmail.com**](mailto\:moulyagreddy@gmail.com)
+- 📫 Reach me at: **moulyagreddy@gmail.com**
 
 ---
 
@@ -29,17 +29,21 @@ Currently exploring **LLMs, Retrieval-Augmented Generation (RAG), and Agentic AI
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,javascript,typescript,sql,c](https://skillicons.dev/icons?i=java,python,javascript,typescript,sql,c)" alt="Programming Languages"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,sql,c" alt="Programming Languages"/>
+</p>
 
 **Backend & Frameworks**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,angular,react](https://skillicons.dev/icons?i=spring,angular,react)" alt="Backend and Frontend Frameworks"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,angular,react" alt="Frameworks"/>
+</p>
 
 **Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,docker,git,github,postman](https://skillicons.dev/icons?i=postgres,docker,git,github,postman)" alt="Databases and Developer Tools"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,docker,git,github,postman" alt="Databases and Tools"/>
+</p>
 
 ---
 
@@ -52,22 +56,9 @@ Currently exploring **LLMs, Retrieval-Augmented Generation (RAG), and Agentic AI
 
 ### 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/moulya-g](https://linkedin.com/in/moulya-g)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/moulya_g_reddy](https://instagram.com/moulya_g_reddy)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>
-&#x20; \</a>
-&#x20; \<a href="[https://moulya-g-portfolio.netlify.app/](https://moulya-g-portfolio.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-blueviolet?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-blueviolet?style=for-the-badge)" alt="Portfolio"/>
-&#x20; \</a>
-\</p>
-
----
-
-### 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Moulyag12&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Moulyag12\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="160" alt="GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Moulyag12&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Moulyag12\&layout=compact\&theme=tokyonight\&hide_border=true)" height="160" alt="Top Languages"/> \</p>
-
-\<p align="center">   \<i>Always learning. Always building. Always improving. 🚀\</i> \</p>
+<p align="left">
+  <a href="https://linkedin.com/in/moulya-g">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/moulya_g_reddy">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram
